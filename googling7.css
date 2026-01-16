@@ -1,0 +1,22 @@
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center; 
+  align-items: center;    
+}
+.one {
+  width: 150px;
+  height: 150px;
+  background: red;
+  transition: all 3s ease-in-out;
+  
+}
+.one:hover{
+
+
+  transform: rotate(360deg);
+  transform-origin: top left;
+
+}
